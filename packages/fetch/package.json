@@ -1,0 +1,17 @@
+{
+  "name": "@repo/fetch",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./src/client.ts",
+  "dependencies": {
+    "@repo/backend": "workspace:*",
+    "openapi-fetch": "^0.14.0"
+  },
+  "scripts": {
+    "build": "openapi-typescript node_modules/@repo/backend/dist/openapi.json -o ./dist/schema.d.ts",
+    "dev": "turbo watch build"
+  },
+  "devDependencies": {
+    "openapi-typescript": "^7.8.0"
+  }
+}

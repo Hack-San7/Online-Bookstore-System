@@ -1,0 +1,17 @@
+{
+  "name": "gs-accessing-data-rest",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\""
+  },
+  "packageManager": "pnpm@10.13.1",
+  "devDependencies": {
+    "dotenv-cli": "^8.0.0",
+    "prettier": "^3.6.2",
+    "run-script-os": "^1.1.6",
+    "turbo": "^2.5.4"
+  }
+}

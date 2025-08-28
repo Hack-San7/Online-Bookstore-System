@@ -1,0 +1,510 @@
+{
+  "authors": [
+    {
+      "firstName": "Callie",
+      "lastName": "Hart"
+    },
+    {
+      "firstName": "Freida",
+      "lastName": "McFadden"
+    },
+    {
+      "firstName": "Joe",
+      "lastName": "Hill"
+    },
+    {
+      "firstName": "Maurice",
+      "lastName": "Sendak"
+    },
+    {
+      "firstName": "George",
+      "lastName": "Orwell"
+    },
+    {
+      "firstName": "Jane",
+      "lastName": "Austen"
+    },
+    {
+      "firstName": "Harper",
+      "lastName": "Lee"
+    },
+    {
+      "firstName": "F. Scott",
+      "lastName": "Fitzgerald"
+    },
+    {
+      "firstName": "J.K.",
+      "lastName": "Rowling"
+    },
+    {
+      "firstName": "Stephen",
+      "lastName": "King"
+    },
+    {
+      "firstName": "Agatha",
+      "lastName": "Christie"
+    },
+    {
+      "firstName": "Ernest",
+      "lastName": "Hemingway"
+    },
+    {
+      "firstName": "Virginia",
+      "lastName": "Woolf"
+    },
+    {
+      "firstName": "Mark",
+      "lastName": "Twain"
+    },
+    {
+      "firstName": "Toni",
+      "lastName": "Morrison"
+    },
+    {
+      "firstName": "Maya",
+      "lastName": "Angelou"
+    },
+    {
+      "firstName": "Gabriel García",
+      "lastName": "Márquez"
+    },
+    {
+      "firstName": "Kurt",
+      "lastName": "Vonnegut"
+    },
+    {
+      "firstName": "Margaret",
+      "lastName": "Atwood"
+    },
+    {
+      "firstName": "Neil",
+      "lastName": "Gaiman"
+    },
+    {
+      "firstName": "Terry",
+      "lastName": "Pratchett"
+    },
+    {
+      "firstName": "Douglas",
+      "lastName": "Adams"
+    },
+    {
+      "firstName": "Isaac",
+      "lastName": "Asimov"
+    },
+    {
+      "firstName": "Ray",
+      "lastName": "Bradbury"
+    }
+  ],
+  "books": [
+    {
+      "isbn": "978-0-452-28423-4",
+      "title": "1984",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/commons/5/51/1984_first_edition_cover.jpg",
+      "edition": "Plume Edition",
+      "publisher": "Plume",
+      "publicationYear": 1949,
+      "numInStock": 25,
+      "numSold": 142,
+      "minThreshold": 10,
+      "buyingPrice": 8.99,
+      "sellingPrice": 14.99,
+      "rating": 4.6,
+      "subject": "Dystopian Fiction",
+      "releaseDate": "1949-06-08",
+      "authorLastNames": ["Orwell"]
+    },
+    {
+      "isbn": "978-0-14-143951-8",
+      "title": "Animal Farm",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Animal_Farm_-_1st_edition.jpg",
+      "edition": "Penguin Classics",
+      "publisher": "Penguin Classics",
+      "publicationYear": 1945,
+      "numInStock": 18,
+      "numSold": 89,
+      "minThreshold": 8,
+      "buyingPrice": 7.5,
+      "sellingPrice": 12.99,
+      "rating": 4.4,
+      "subject": "Political Satire",
+      "releaseDate": "1945-08-17",
+      "authorLastNames": ["Orwell"]
+    },
+    {
+      "isbn": "978-0-14-143962-4",
+      "title": "Pride and Prejudice",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/en/0/09/Brock_Pride_and_Prejudice.jpg",
+      "edition": "Penguin Classics",
+      "publisher": "Penguin Classics",
+      "publicationYear": 1813,
+      "numInStock": 22,
+      "numSold": 156,
+      "minThreshold": 12,
+      "buyingPrice": 9.25,
+      "sellingPrice": 15.99,
+      "rating": 4.7,
+      "subject": "Romance",
+      "releaseDate": "1813-01-28",
+      "authorLastNames": ["Austen"]
+    },
+    {
+      "isbn": "978-0-06-112008-4",
+      "title": "To Kill a Mockingbird",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/commons/4/4f/To_Kill_a_Mockingbird_%28first_edition_cover%29.jpg",
+      "edition": "Harper Perennial Modern Classics",
+      "publisher": "Harper Perennial",
+      "publicationYear": 1960,
+      "numInStock": 30,
+      "numSold": 203,
+      "minThreshold": 15,
+      "buyingPrice": 10.5,
+      "sellingPrice": 17.99,
+      "rating": 4.8,
+      "subject": "Literary Fiction",
+      "releaseDate": "1960-07-11",
+      "authorLastNames": ["Lee"]
+    },
+    {
+      "isbn": "978-0-7432-7356-5",
+      "title": "The Great Gatsby",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/commons/7/7a/The_Great_Gatsby_Cover_1925_Retouched.jpg",
+      "edition": "Scribner Edition",
+      "publisher": "Scribner",
+      "publicationYear": 1925,
+      "numInStock": 28,
+      "numSold": 178,
+      "minThreshold": 12,
+      "buyingPrice": 8.75,
+      "sellingPrice": 14.99,
+      "rating": 4.5,
+      "subject": "Literary Fiction",
+      "releaseDate": "1925-04-10",
+      "authorLastNames": ["Fitzgerald"]
+    },
+    {
+      "isbn": "978-0-439-70818-8",
+      "title": "Harry Potter and the Philosopher's Stone",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/en/6/6b/Harry_Potter_and_the_Philosopher%27s_Stone_Book_Cover.jpg",
+      "edition": "US Edition",
+      "publisher": "Scholastic",
+      "publicationYear": 1997,
+      "numInStock": 45,
+      "numSold": 312,
+      "minThreshold": 20,
+      "buyingPrice": 12.0,
+      "sellingPrice": 19.99,
+      "rating": 4.9,
+      "subject": "Fantasy",
+      "releaseDate": "1997-06-26",
+      "authorLastNames": ["Rowling"]
+    },
+    {
+      "isbn": "978-0-385-12167-9",
+      "title": "The Shining",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/commons/0/09/The_Shining_%281977%29_front_cover%2C_first_edition.jpg",
+      "edition": "Doubleday Edition",
+      "publisher": "Doubleday",
+      "publicationYear": 1977,
+      "numInStock": 20,
+      "numSold": 134,
+      "minThreshold": 10,
+      "buyingPrice": 11.25,
+      "sellingPrice": 18.99,
+      "rating": 4.3,
+      "subject": "Horror",
+      "releaseDate": "1977-01-28",
+      "authorLastNames": ["King"]
+    },
+    {
+      "isbn": "978-0-06-207348-4",
+      "title": "And Then There Were None",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/en/2/26/And_Then_There_Were_None_US_First_Edition_Cover_1940.jpg",
+      "edition": "William Morrow Paperbacks",
+      "publisher": "William Morrow",
+      "publicationYear": 1939,
+      "numInStock": 16,
+      "numSold": 98,
+      "minThreshold": 8,
+      "buyingPrice": 9.99,
+      "sellingPrice": 16.99,
+      "rating": 4.6,
+      "subject": "Mystery",
+      "releaseDate": "1939-11-06",
+      "authorLastNames": ["Christie"]
+    },
+    {
+      "isbn": "978-0-684-80071-4",
+      "title": "The Old Man and the Sea",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/commons/0/00/The_Old_Man_and_the_Sea_%281952%29_front_cover%2C_first_edition.jpg",
+      "edition": "Scribner Edition",
+      "publisher": "Scribner",
+      "publicationYear": 1952,
+      "numInStock": 14,
+      "numSold": 76,
+      "minThreshold": 6,
+      "buyingPrice": 8.5,
+      "sellingPrice": 13.99,
+      "rating": 4.2,
+      "subject": "Literary Fiction",
+      "releaseDate": "1952-09-01",
+      "authorLastNames": ["Hemingway"]
+    },
+    {
+      "isbn": "978-0-15-690739-6",
+      "title": "Mrs. Dalloway",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/en/6/67/Mrs._Dalloway_cover.jpg",
+      "edition": "Harcourt Brace Edition",
+      "publisher": "Harcourt Brace",
+      "publicationYear": 1925,
+      "numInStock": 12,
+      "numSold": 45,
+      "minThreshold": 5,
+      "buyingPrice": 10.25,
+      "sellingPrice": 16.99,
+      "rating": 4.1,
+      "subject": "Modernist Literature",
+      "releaseDate": "1925-05-14",
+      "authorLastNames": ["Woolf"]
+    },
+    {
+      "isbn": "978-0-486-40077-6",
+      "title": "Adventures of Huckleberry Finn",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/commons/6/61/Huckleberry_Finn_book.JPG",
+      "edition": "Dover Thrift Edition",
+      "publisher": "Dover Publications",
+      "publicationYear": 1884,
+      "numInStock": 19,
+      "numSold": 87,
+      "minThreshold": 8,
+      "buyingPrice": 6.75,
+      "sellingPrice": 11.99,
+      "rating": 4.3,
+      "subject": "Adventure",
+      "releaseDate": "1884-12-10",
+      "authorLastNames": ["Twain"]
+    },
+    {
+      "isbn": "978-1-4000-3341-6",
+      "title": "Beloved",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Beloved_%281987_1st_ed_dust_jacket_cover%29.jpg",
+      "edition": "Vintage International",
+      "publisher": "Vintage",
+      "publicationYear": 1987,
+      "numInStock": 15,
+      "numSold": 92,
+      "minThreshold": 7,
+      "buyingPrice": 11.5,
+      "sellingPrice": 18.99,
+      "rating": 4.4,
+      "subject": "Historical Fiction",
+      "releaseDate": "1987-09-02",
+      "authorLastNames": ["Morrison"]
+    },
+    {
+      "isbn": "978-0-345-39180-3",
+      "title": "I Know Why the Caged Bird Sings",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/commons/1/17/I_Know_Why_the_Caged_Bird_Sings_front_cover%2C_1969_first_edition.jpg",
+      "edition": "Ballantine Books",
+      "publisher": "Ballantine Books",
+      "publicationYear": 1969,
+      "numInStock": 13,
+      "numSold": 68,
+      "minThreshold": 6,
+      "buyingPrice": 9.75,
+      "sellingPrice": 15.99,
+      "rating": 4.5,
+      "subject": "Autobiography",
+      "releaseDate": "1969-02-01",
+      "authorLastNames": ["Angelou"]
+    },
+    {
+      "isbn": "978-0-06-088328-7",
+      "title": "One Hundred Years of Solitude",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/en/a/a0/Cien_a%C3%B1os_de_soledad_%28book_cover%2C_1967%29.jpg",
+      "edition": "Harper Perennial Modern Classics",
+      "publisher": "Harper Perennial",
+      "publicationYear": 1967,
+      "numInStock": 11,
+      "numSold": 54,
+      "minThreshold": 5,
+      "buyingPrice": 12.25,
+      "sellingPrice": 19.99,
+      "rating": 4.6,
+      "subject": "Magical Realism",
+      "releaseDate": "1967-05-30",
+      "authorLastNames": ["Márquez"]
+    },
+    {
+      "isbn": "978-0-385-33384-9",
+      "title": "Slaughterhouse-Five",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Slaughterhouse-Five_%28first_edition%29_-_Kurt_Vonnegut.jpg",
+      "edition": "Dell Edition",
+      "publisher": "Dell",
+      "publicationYear": 1969,
+      "numInStock": 17,
+      "numSold": 73,
+      "minThreshold": 8,
+      "buyingPrice": 10.0,
+      "sellingPrice": 16.99,
+      "rating": 4.4,
+      "subject": "Science Fiction",
+      "releaseDate": "1969-03-31",
+      "authorLastNames": ["Vonnegut"]
+    },
+    {
+      "isbn": "978-0-385-49081-8",
+      "title": "The Handmaid’s Tale",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/en/1/18/TheHandmaidsTale%281stEd%29.jpg",
+      "edition": "Anchor Books",
+      "publisher": "Anchor Books",
+      "publicationYear": 1985,
+      "numInStock": 26,
+      "numSold": 167,
+      "minThreshold": 12,
+      "buyingPrice": 11.75,
+      "sellingPrice": 19.99,
+      "rating": 4.7,
+      "subject": "Dystopian Fiction",
+      "releaseDate": "1985-08-01",
+      "authorLastNames": ["Atwood"]
+    },
+    {
+      "isbn": "978-0-06-055581-7",
+      "title": "Good Omens",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/en/0/0a/Goodomenscover.jpg",
+      "edition": "William Morrow Paperbacks",
+      "publisher": "William Morrow",
+      "publicationYear": 1990,
+      "numInStock": 21,
+      "numSold": 118,
+      "minThreshold": 10,
+      "buyingPrice": 10.5,
+      "sellingPrice": 17.99,
+      "rating": 4.8,
+      "subject": "Fantasy",
+      "releaseDate": "1990-05-01",
+      "authorLastNames": ["Gaiman", "Pratchett"]
+    },
+    {
+      "isbn": "978-0-345-39180-1",
+      "title": "The Hitchhiker’s Guide to the Galaxy",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/en/b/bd/H2G2_UK_front_cover.jpg",
+      "edition": "Del Rey Edition",
+      "publisher": "Del Rey",
+      "publicationYear": 1979,
+      "numInStock": 32,
+      "numSold": 201,
+      "minThreshold": 15,
+      "buyingPrice": 9.25,
+      "sellingPrice": 15.99,
+      "rating": 4.7,
+      "subject": "Science Fiction",
+      "releaseDate": "1979-10-12",
+      "authorLastNames": ["Adams"]
+    },
+    {
+      "isbn": "978-0-553-29337-0",
+      "title": "Foundation",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/en/d/d9/Foundation_-_Isaac_Asimov_%28Gnome_1951%29.jpg",
+      "edition": "Bantam Spectra",
+      "publisher": "Bantam Spectra",
+      "publicationYear": 1951,
+      "numInStock": 24,
+      "numSold": 89,
+      "minThreshold": 10,
+      "buyingPrice": 11.0,
+      "sellingPrice": 18.99,
+      "rating": 4.5,
+      "subject": "Science Fiction",
+      "releaseDate": "1951-05-01",
+      "authorLastNames": ["Asimov"]
+    },
+    {
+      "isbn": "978-1-4516-7331-9",
+      "title": "Fahrenheit 451",
+      "coverPicture": "https://upload.wikimedia.org/wikipedia/en/d/db/Fahrenheit_451_1st_ed_cover.jpg",
+      "edition": "Simon & Schuster Edition",
+      "publisher": "Simon & Schuster",
+      "publicationYear": 1953,
+      "numInStock": 29,
+      "numSold": 145,
+      "minThreshold": 12,
+      "buyingPrice": 9.5,
+      "sellingPrice": 16.99,
+      "rating": 4.6,
+      "subject": "Dystopian Fiction",
+      "releaseDate": "1953-10-19",
+      "authorLastNames": ["Bradbury"]
+    },
+    {
+      "isbn": "978-0-0626-4469-5",
+      "title": "Hansel and Gretel",
+      "coverPicture": "https://stephenkingbooks.co.uk/wp-content/uploads/2025/02/Hansel-and-Gretel-cover_Final-300x271.jpg",
+      "edition": "First",
+      "publisher": "HarperCollins",
+      "publicationYear": 2025,
+      "numInStock": 0,
+      "numSold": 0,
+      "minThreshold": 0,
+      "buyingPrice": 15.0,
+      "sellingPrice": 27.99,
+      "rating": 5.0,
+      "subject": "Horror",
+      "releaseDate": "2025-09-02",
+      "authorLastNames": ["King", "Sendak"]
+    },
+    {
+      "isbn": "978-1-4642-6091-9",
+      "title": "The Intruder",
+      "coverPicture": "https://www.fictiondb.com/covers/1464260915.jpg",
+      "edition": "First",
+      "publisher": "Sourcebooks",
+      "publicationYear": 2025,
+      "numInStock": 0,
+      "numSold": 0,
+      "minThreshold": 0,
+      "buyingPrice": 12.0,
+      "sellingPrice": 25.99,
+      "rating": 5,
+      "subject": "Mystery",
+      "releaseDate": "2025-10-07",
+      "authorLastNames": ["McFadden"]
+    },
+    {
+      "isbn": "978-0-0622-0060-0",
+      "title": "King Sorrow: A Novel",
+      "coverPicture": "https://joehill.nl/TheCollection/wp-content/uploads/2025/04/bKingSorrowtemp.png",
+      "edition": "First",
+      "publisher": "HarperCollins",
+      "publicationYear": 2025,
+      "numInStock": 0,
+      "numSold": 0,
+      "minThreshold": 0,
+      "buyingPrice": 20.5,
+      "sellingPrice": 38.0,
+      "rating": 5.0,
+      "subject": "Fantasy",
+      "releaseDate": "2025-10-21",
+      "authorLastNames": ["Hill"]
+    },
+    {
+      "isbn": "978-1-5387-7420-5",
+      "title": "Quicksilver",
+      "coverPicture": "https://calliehart.com/wp-content/uploads/2024/09/Screenshot-2024-09-12-at-6.59.35%E2%80%AFAM-720x1024.png",
+      "edition": "First",
+      "publisher": "Grand Central Publishing",
+      "publicationYear": 2025,
+      "numInStock": 0,
+      "numSold": 0,
+      "minThreshold": 0,
+      "buyingPrice": 22.59,
+      "sellingPrice": 35.99,
+      "rating": 5.0,
+      "subject": "Romance",
+      "releaseDate": "2025-08-19",
+      "authorLastNames": ["Hart"]
+    }
+  ]
+}

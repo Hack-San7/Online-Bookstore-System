@@ -1,0 +1,20 @@
+{
+  "name": "@repo/backend",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./dist",
+  "scripts": {
+    "gradle": "dotenv -e ../../.env -c -- run-script-os",
+    "gradle:win32": "gradlew.bat",
+    "gradle:default": "./gradlew",
+    "build": "pnpm run gradle -- generateOpenApiDocs",
+    "bootRun": "pnpm run gradle -- bootRun",
+    "watch-build": "turbo watch build",
+    "dev": "turbo run bootRun watch-build",
+    "mysql": "mysql -u $MYSQL_USERNAME -p$MYSQL_PASSWORD -h $MYSQL_HOST -P $MYSQL_PORT $MYSQL_DATABASE",
+    "load-dummy-data": "curl -H \"Content-Type: application/json\" -X POST --data-binary @- http://localhost:8080/temp/load-dummy-data < data.json"
+  },
+  "devDependencies": {
+    "run-script-os": "^1.1.6"
+  }
+}
